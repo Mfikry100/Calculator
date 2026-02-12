@@ -1,0 +1,214 @@
+ * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        /* background: linear-gradient(135deg, #e22e2e 0%, #764ba2 100%); */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #result {
+        display: none;  
+    }
+
+    .calculator {
+        position: relative;
+        margin: auto;
+        background: rgb(136, 136, 136);
+        border-radius: 20px;
+        box-shadow: -5px 8px 9px 0px rgba(0, 0, 0, 0.3);
+        padding: 20px;
+        width: 380px;
+        height: 485px;
+    }
+
+    .display {
+        background: #333;
+        color: #fff;
+        font-size: 2.5rem;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: right;
+        margin-bottom: 20px;
+        min-height: 60px;
+        word-wrap: break-word;
+        word-break: break-all;
+        height: 100px;
+    }
+
+    /* .buttons {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+    } */
+
+    button {
+        padding: 20px;
+        font-size: 1.3rem;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background: #f0f0f0;
+        color: #333;
+        transition: all 0.2s;
+        font-weight: 600;
+        height: 60px;
+        min-width: 60px;
+    }
+
+    /* button:hover {
+        background: #e0e0e0;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    } */
+
+    button:active {
+        transform: translateY(0);
+    }
+
+    .operator {
+        background: #667eea;
+        color: white;
+    }
+
+    /* .operator:hover {
+        background: #5568d3;
+    } */
+
+    .equals {
+        background: #48bb78;
+        color: white;
+        flex-grow: 2;
+    }
+
+    /* .equals:hover {
+        background: #38a169;
+    } */
+
+
+
+    /* .clear:hover {
+        background: #e53e3e;
+    } */
+
+    .delete {
+        background: #ed8936;
+        color: white;
+        height: 20px;
+        width: 20px;
+        padding: 20px;
+        font-size: 1.3rem;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: 600;
+        height: 60px;
+    }
+
+    /* .delete:hover {
+        background: #dd6b20;
+    } */
+
+    #sub-screen {
+    text-align: left;
+    font-size: 1.5rem;
+    color: #a3a1e9;
+    background-color: #6a6b9e;
+    min-height: 20px;
+    margin-bottom: 5px;
+    word-wrap: break-word;
+    word-break: break-all;
+    border-radius: 8px;
+    padding-left: 5px;
+    height: 35px;
+}
+
+.number-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-direction: row;
+    width: 200px;
+    height: 200px;
+    /* background-color: darkgreen; */
+    justify-content: space-around;
+}
+
+.zero-buttons {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-direction: row;
+    width: 200px;
+    height: 60px;
+    /* background-color: darkgreen; */
+    justify-content: space-around;
+    top: -250px;
+}
+
+.zero {
+    flex-grow: 2;
+}
+
+.ac-del {
+    margin-left: 10px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 130px;
+    height: 60px;
+    /* background-color: darkred; */
+    justify-content: right;
+    top: -200px;
+    left: 200px;
+}
+
+.clear {
+    background: #f56565;
+    color: white;
+    height: 20px;
+    width: 45%;
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    height: 60px;
+    padding: 0;
+}
+
+.delete {
+    background: #ed8936;
+    color: white;
+    height: 20px;
+    width: 45%;
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    height: 60px;
+    padding: 0;
+}
+
+.operator-buttons {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    height: 200px;
+    /* background-color: darkblue; */
+    justify-content: space-around;
+    left: 210px;
+    width: 130px;
+    top: -190px;
+}
